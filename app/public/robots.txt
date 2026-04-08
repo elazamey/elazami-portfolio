@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /.git
+Disallow: /node_modules
+
+# Crawl delay
+Crawl-delay: 1
+
+# Sitemaps
+Sitemap: https://celia.co/sitemap.xml
